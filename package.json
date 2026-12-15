@@ -1,0 +1,12 @@
+﻿{
+    "name":  "com.kershvrc.guistylebatcheditor",
+    "displayName":  "Gui Style Batch Editor",
+    "version":  "0.0.1",
+    "unity":  "2022.3",
+    "description":  "Gui Style Batch Editor tool for VRChat.",
+    "url":  "https://github.com",
+    "author":  {
+                   "name":  "kershvrc",
+                   "url":  "https://github.com"
+               }
+}
