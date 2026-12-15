@@ -2,7 +2,7 @@
     "name":  "KershVRC.GuiStyleBatchEditor.Editor",
     "rootNamespace":  "KershVRC.GuiStyleBatchEditor.Editor",
     "references":  [
-
+                       "Unity.TextMeshPro"
                    ],
     "includePlatforms":  [
                              "Editor"
