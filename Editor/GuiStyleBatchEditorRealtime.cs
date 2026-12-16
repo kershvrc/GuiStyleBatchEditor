@@ -266,7 +266,7 @@ public class GuiStyleBatchEditor : EditorWindow
 
     private Vector2 _scrollPos;
 
-    [MenuItem("Tools/VRChat UI/GUI Style Batch Editor")]
+    [MenuItem("Tools/KershVRC/VRChat UI/GUI Style Batch Editor")]
     public static void OpenWindow()
     {
         GuiStyleBatchEditor window = GetWindow<GuiStyleBatchEditor>("GUI Style Batch Editor");
